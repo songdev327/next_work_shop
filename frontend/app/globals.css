@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.main-sidebar{
+  background: linear-gradient(180deg, #001f4d 0%, #003c8f 50%, #0066cc 100%);
+}
+
+.app-header{
+  background: linear-gradient(180deg, #001f4d 0%, #063576 50%,#07427c 80%, #0e26b3 100%);
+}
+
+/* ในไฟล์ globals.css หรืออื่นๆ ที่ใช้ทั่วโปรเจค */
+
+.shop-theme-1 .main-sidebar {
+  background: linear-gradient(180deg, #001f4d 0%, #003c8f 50%, #0066cc 100%);
+}
+.shop-theme-1 .app-header {
+  background: linear-gradient(180deg, #001f4d 0%, #063576 50%,#07427c 80%, #0e26b3 100%);
+}
+
+.shop-theme-2 .main-sidebar {
+  background: linear-gradient(180deg, #2d2d2d 0%, #313131 50%, #3f3f3f 100%);
+}
+.shop-theme-2 .app-header {
+  background: linear-gradient(180deg, #3f3f3f 0%, #3f3f3f 50%,#3f3f3f 80%, #3f3f3f 100%);
+}
+
+.shop-theme-3 .main-sidebar {
+  background: linear-gradient(180deg, #017d01 0%, #006600 50%, #028002 100%);
+}
+.shop-theme-3 .app-header {
+  background: linear-gradient(180deg, #048a04 0%, #007a00 50%, #018301 80%, #029102 100%);
+}
+
+.shop-theme-4 .main-sidebar {
+  background: linear-gradient(180deg, #330033 0%, #660066 50%, #990099 100%);
+}
+.shop-theme-4 .app-header {
+  background: linear-gradient(180deg, #330033 0%, #7a007a 50%, #b300b3 80%, #e600e6 100%);
+}
+
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
